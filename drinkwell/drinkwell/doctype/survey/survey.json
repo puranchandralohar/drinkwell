@@ -1,0 +1,311 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-18 07:53:36.049427",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "area",
+  "section_break_umwm",
+  "name1",
+  "section_break_occk",
+  "gender",
+  "section_break_cxox",
+  "age",
+  "section_break_aefn",
+  "phone",
+  "section_break_slsh",
+  "wasa_direct_line",
+  "drinkwell_water_atm_booth",
+  "collect_from_submersible_pump_around",
+  "need_to_collect_from_distant_area",
+  "tubewell",
+  "blue_jar_vendor",
+  "others",
+  "section_break_lbyc",
+  "question_2",
+  "question_3",
+  "no",
+  "bad_smell",
+  "iron_problem",
+  "salinity",
+  "supply_unavailable_from_pump",
+  "others1",
+  "question_4",
+  "convenience",
+  "price",
+  "water_quality",
+  "reliability",
+  "customer_service",
+  "section_break_zpzc",
+  "question_5",
+  "question_6",
+  "question_7",
+  "question_8",
+  "question_9",
+  "question_10"
+ ],
+ "fields": [
+  {
+   "fieldname": "area",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Area",
+   "options": "Bastuhara Colony\nRupsha Char Colony",
+   "reqd": 1
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "reqd": 1
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_umwm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_occk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_cxox",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_aefn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_lbyc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "(\u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8 \u0996\u09be\u09ac\u09be\u09b0 \u09aa\u09be\u09a8\u09bf \u09af\u09cb\u0997\u09be\u09dc\u09c7 \u0986\u09aa\u09a8\u09bf \u0995\u09bf \u09b8\u09a8\u09cd\u09a4\u09c1\u09b7\u09cd\u099f?)",
+   "fieldname": "question_2",
+   "fieldtype": "Select",
+   "label": "2- Are you satisfied with the current drinkable water supply?",
+   "options": "Yes\nNo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_zpzc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "(\u0986\u09aa\u09a8\u09be\u09b0 \u0996\u09be\u09ac\u09be\u09b0 \u09aa\u09be\u09a8\u09bf \u0995\u09bf \u09ab\u09c1\u099f\u09bf\u09df\u09c7 \u09ac\u09be \u09ab\u09bf\u09b2\u09cd\u099f\u09be\u09b0 \u0995\u09b0\u09c7 \u0996\u09c7\u09a4\u09c7 \u09b9\u09df?)",
+   "fieldname": "question_5",
+   "fieldtype": "Select",
+   "label": "5- Do you need to transform (boil or filter) the Drinking water?",
+   "reqd": 1
+  },
+  {
+   "description": "(\u0986\u09aa\u09a8\u09be\u09b0 \u09aa\u09b0\u09bf\u09ac\u09be\u09b0\u09c7\u09b0 \u09b8\u09a6\u09b8\u09cd\u09af \u09b8\u0982\u0996\u09cd\u09af\u09be \u0995\u09a4?)",
+   "fieldname": "question_6",
+   "fieldtype": "Select",
+   "label": "6- How many people do you have in your household?",
+   "options": "1-5\n6-10\n11-15\n16-20",
+   "reqd": 1
+  },
+  {
+   "description": "(\u0986\u09aa\u09a8\u09be\u09b0 \u09ac\u09be\u09b8\u09be\u09df \u0995\u09c7\u0993 \u09ac\u09cd\u09b2 \u099c\u09be\u09b0\u09c7 \u09aa\u09be\u09a8\u09bf \u09b8\u09b0\u09ac\u09b0\u09be\u09b9 \u0995\u09b0\u09c7 \u0995\u09bf?)",
+   "fieldname": "question_7",
+   "fieldtype": "Select",
+   "label": "7- Does anyone deliver water through a blue jar in your house?",
+   "options": "Yes\nNo",
+   "reqd": 1
+  },
+  {
+   "description": "( \u0986\u09aa\u09a8\u09be\u09b0 \u09aa\u09b0\u09bf\u09ac\u09be\u09b0\u09c7\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u09a6\u09bf\u09a8 \u09aa\u09be\u09a8 \u0995\u09b0\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u0995\u09a4 \u09b2\u09bf\u099f\u09be\u09b0  \u09aa\u09be\u09a8\u09bf  \u09aa\u09cd\u09b0\u09af\u09bc\u09cb\u099c\u09a8?  )",
+   "fieldname": "question_8",
+   "fieldtype": "Select",
+   "label": "8- How many liters of water does your household need daily for drinking ?",
+   "options": "5-10 Liters\n11-15 Liters\n16-20 Liters\n21-25 Liters\n26-30 Liters",
+   "reqd": 1
+  },
+  {
+   "description": " (  \u0986\u09aa\u09a8\u09bf \u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8\u09c7 \u09aa\u09cd\u09b0\u09a4\u09bf\u09ae\u09be\u09b8\u09c7 \u09ac\u09bf\u09b6\u09c1\u09a6\u09cd\u09a7 \u09aa\u09be\u09a8\u09bf\u09b0 \u099c\u09a8\u09cd\u09af \u0995\u09a4 \u0996\u09b0\u099a \u0995\u09b0\u099b\u09c7\u09a8?  )",
+   "fieldname": "question_9",
+   "fieldtype": "Select",
+   "label": " 9 \u2013 How much do you currently spend on drinking water per month?",
+   "reqd": 1
+  },
+  {
+   "description": "( \u09ac\u09bf\u09b6\u09c1\u09a6\u09cd\u09a7  \u0996\u09be\u09ac\u09be\u09b0 \u09aa\u09be\u09a8\u09bf\u09b0 \u099c\u09a8\u09cd\u09af \u0986\u09aa\u09a8\u09bf \u09aa\u09cd\u09b0\u09a4\u09bf \u09b2\u09bf\u099f\u09be\u09b0\u09c7 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0995\u09a4 \u099f\u09be\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u0987\u099a\u09cd\u099b\u09c1\u0995?)",
+   "fieldname": "question_10",
+   "fieldtype": "Data",
+   "label": "10-What is the maximum amount you would be willing to pay per liter for  consumable drinking water?",
+   "reqd": 1
+  },
+  {
+   "description": "(\u098f\u0995\u099f\u09bf \u09a8\u09a4\u09c1\u09a8 \u0996\u09be\u09ac\u09be\u09b0 \u09aa\u09be\u09a8\u09bf \u09b8\u09b0\u09ac\u09b0\u09be\u09b9 \u09b8\u09c7\u09ac\u09be \u09ac\u09c7\u099b\u09c7 \u09a8\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0\u09c7 \u0986\u09aa\u09a8\u09be\u09b0 \u0995\u09be\u099b\u09c7 \u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7 \u0997\u09c1\u09b0\u09c1\u09a4\u09cd\u09ac\u09aa\u09c2\u09b0\u09cd\u09a3 \u09ac\u09bf\u09b7\u09af\u09bc\u0997\u09c1\u09b2\u09cb \u0995\u09c0 \u0995\u09c0?)",
+   "fieldname": "question_4",
+   "fieldtype": "Section Break",
+   "label": "4- What are the most important factors you would consider when choosing a new drinking water service?"
+  },
+  {
+   "default": "0",
+   "fieldname": "convenience",
+   "fieldtype": "Check",
+   "label": "Convenience (\u09b8\u09c1\u09ac\u09bf\u09a7\u09be)"
+  },
+  {
+   "default": "0",
+   "fieldname": "price",
+   "fieldtype": "Check",
+   "label": "Price (\u09ae\u09c2\u09b2\u09cd\u09af)"
+  },
+  {
+   "default": "0",
+   "fieldname": "water_quality",
+   "fieldtype": "Check",
+   "label": "Water quality (\u09aa\u09be\u09a8\u09bf\u09b0 \u0997\u09c1\u09a3\u0997\u09a4 \u09ae\u09be\u09a8)"
+  },
+  {
+   "default": "0",
+   "fieldname": "reliability",
+   "fieldtype": "Check",
+   "label": "Reliability (\u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09af\u09cb\u0997\u09cd\u09af\u09a4\u09be)"
+  },
+  {
+   "default": "0",
+   "fieldname": "customer_service",
+   "fieldtype": "Check",
+   "label": "Customer service (\u0997\u09cd\u09b0\u09be\u09b9\u0995 \u09b8\u09c7\u09ac\u09be)"
+  },
+  {
+   "description": "(\u0986\u09aa\u09a8\u09bf \u0986\u09aa\u09a8\u09be\u09b0 \u0996\u09be\u09ac\u09be\u09b0 \u09aa\u09be\u09a8\u09bf \u0995\u09bf\u09ad\u09be\u09ac\u09c7 \u09b8\u0982\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7\u09a8?)\n\n",
+   "fieldname": "section_break_slsh",
+   "fieldtype": "Section Break",
+   "label": "1- How do you collect drinkable water?"
+  },
+  {
+   "default": "0",
+   "fieldname": "wasa_direct_line",
+   "fieldtype": "Check",
+   "label": "WASA direct line (\u0993\u09df\u09be\u09b8\u09be\u09b0 \u09b2\u09be\u0987\u09a8 \u09a5\u09c7\u0995\u09c7 \u09aa\u09cd\u09b0\u09be\u09aa\u09cd\u09a4 \u09aa\u09be\u09a8\u09bf)"
+  },
+  {
+   "default": "0",
+   "fieldname": "drinkwell_water_atm_booth",
+   "fieldtype": "Check",
+   "label": "Drinkwell water ATM Booth (\u09a1\u09cd\u09b0\u09bf\u0982\u0995\u0993\u09af\u09bc\u09c7\u09b2 \u09aa\u09be\u09a8\u09bf\u09b0  \u098f\u099f\u09bf\u098f\u09ae \u09ac\u09c1\u09a5)"
+  },
+  {
+   "default": "0",
+   "fieldname": "collect_from_submersible_pump_around",
+   "fieldtype": "Check",
+   "label": "Collect from submersible pump around (\u0986\u09b6\u09c7\u09aa\u09be\u09b6\u09c7\u09b0 \u09b8\u09be\u09ac\u09ae\u09be\u09b0\u09cd\u09b8\u09bf\u09ac\u09b2 \u09aa\u09be\u09ae\u09cd\u09aa \u09a5\u09c7\u0995\u09c7 \u09aa\u09be\u09a8\u09bf \u09b8\u0982\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09bf)"
+  },
+  {
+   "default": "0",
+   "fieldname": "need_to_collect_from_distant_area",
+   "fieldtype": "Check",
+   "label": "Need to collect from distant area (\u09a6\u09c2\u09b0\u09ac\u09b0\u09cd\u09a4\u09c0 \u09b8\u09cd\u09a5\u09be\u09a8 \u09a5\u09c7\u0995\u09c7 \u09aa\u09be\u09a8\u09bf \u09b8\u0982\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09bf)"
+  },
+  {
+   "default": "0",
+   "fieldname": "tubewell",
+   "fieldtype": "Check",
+   "label": "Tubewell (\u099f\u09bf\u0989\u09ac\u0993\u09af\u09bc\u09c7\u09b2)"
+  },
+  {
+   "default": "0",
+   "fieldname": "blue_jar_vendor",
+   "fieldtype": "Check",
+   "label": "Blue Jar vendor (\u09ac\u09cd\u09b2 \u099c\u09be\u09b0 \u09ad\u09c7\u09a8\u09cd\u09a1\u09be\u09b0)"
+  },
+  {
+   "default": "0",
+   "fieldname": "others",
+   "fieldtype": "Check",
+   "label": "Others"
+  },
+  {
+   "description": "( \u0986\u09aa\u09a8\u09bf \u0996\u09be\u09ac\u09be\u09b0 \u09aa\u09be\u09a8\u09bf \u09aa\u09be\u09a8 \u0995\u09b0\u09be\u09b0 \u09b8\u09ae\u09df \u0995\u09cb\u09a8\u09cb \u09b8\u09ae\u09b8\u09cd\u09af\u09be\u09b0 \u09b8\u09ae\u09cd\u09ae\u09c1\u0996\u09c0\u09a8 \u09b9\u09a8 \u0995\u09bf\u09a8\u09be\u0964 \u09af\u09a6\u09bf \u09b9\u09df\u09c7 \u09a5\u09be\u0995\u09c7\u09a8 \u09b8\u09ae\u09b8\u09cd\u09af\u09be\u099f\u09bf \u0995\u09bf ?)",
+   "fieldname": "question_3",
+   "fieldtype": "Section Break",
+   "label": "3- Do you face any problems while drinking water? If yes, what is the problem ?"
+  },
+  {
+   "default": "0",
+   "fieldname": "no",
+   "fieldtype": "Check",
+   "label": "No"
+  },
+  {
+   "default": "0",
+   "fieldname": "bad_smell",
+   "fieldtype": "Check",
+   "label": "Bad smell (\u09a6\u09c1\u09b0\u09cd\u0997\u09a8\u09cd\u09a7)"
+  },
+  {
+   "default": "0",
+   "fieldname": "iron_problem",
+   "fieldtype": "Check",
+   "label": "Iron Problem (\u0986\u09df\u09b0\u09a8 \u09b8\u09ae\u09b8\u09cd\u09af\u09be)"
+  },
+  {
+   "default": "0",
+   "fieldname": "salinity",
+   "fieldtype": "Check",
+   "label": "Salinity (\u09b2\u09ac\u09a3\u09be\u0995\u09cd\u09a4\u09a4\u09be)"
+  },
+  {
+   "default": "0",
+   "fieldname": "supply_unavailable_from_pump",
+   "fieldtype": "Check",
+   "label": "Supply unavailable from pump (\u0993\u09af\u09bc\u09be\u09b8\u09be \u09aa\u09be\u09ae\u09cd\u09aa\u09c7 \u09aa\u09be\u09a8\u09bf \u09b8\u09b0\u09ac\u09b0\u09be\u09b9 \u09ac\u09a8\u09cd\u09a7)"
+  },
+  {
+   "default": "0",
+   "fieldname": "others1",
+   "fieldtype": "Check",
+   "label": "Others"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-19 20:31:27.375658",
+ "modified_by": "Administrator",
+ "module": "Drinkwell",
+ "name": "Survey",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
